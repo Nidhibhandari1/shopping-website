@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us - ShopIt All</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      background: #f4f4f4;
+    }
+
+    header {
+      background-color: #ff6f61;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #ffcc00;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #333;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .contact-card {
+      background: linear-gradient(to right, #ffffff, #fbe9e7);
+      padding: 30px 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      width: 320px;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+    }
+
+    .contact-card h2 {
+      margin-bottom: 25px;
+      font-size: 1.8em;
+      color: #333;
+    }
+
+    .contact-item {
+      margin: 15px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      font-size: 1.1em;
+      color: #333;
+    }
+
+    .contact-item img {
+      width: 28px;
+      height: 28px;
+      transition: transform 0.2s;
+    }
+
+    .contact-item img:hover {
+      transform: scale(1.2);
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ShopIt All</h1>
+  <p>Your one-stop shop for everything!</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="products.html">Products</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="main">
+  <div class="contact-card">
+    <h2>Contact Us</h2>
+
+    <div class="contact-item">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+      <span><strong>/shopitall</strong></span>
+    </div>
+
+    <div class="contact-item">
+      <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+      <span><strong>@shopitall_store</strong></span>
+    </div>
+
+    <div class="contact-item">
+      <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" alt="Phone">
+      <span><strong>+1 (800) 123‑4567</strong></span>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2025 ShopIt All. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
